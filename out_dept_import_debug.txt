@@ -1,0 +1,11 @@
+Reading spreadsheet: Table (version 1) 2 term 2025-2026 (1).xlsx
+Processing PDF: 3-اللائحة الداخلية للعمل بنظام الساعات المعتمدة لكلية العلوم-جامعة طنطا.pdf
+Processing PDF: اتخاذ قرار.pdf
+Processing PDF: بترول وتعدين.pdf
+Processing PDF: بيوتقنية.pdf
+Processing PDF: جدول القاعات ترم ثانى 2025-2026  (1).pdf
+Processing PDF: فضاء وفلك.pdf
+Processing PDF: لائحة كلية العلوم  الجديدة  2023.pdf
+Processing PDF: لائحة كلية العلوم  الجديدة 2022.pdf
+Processing PDF: لائحة مقررات البرنامج لشعب العلوم والرياضيات والدرجات.docx.pdf
+Could not find the section header "مادة (1) أقسام الكلية" in the regulation file.

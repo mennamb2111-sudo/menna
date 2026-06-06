@@ -1,0 +1,167 @@
+﻿
+  Dropping all tables ............................................ 8.03ms DONE
+
+   INFO  Preparing database.  
+
+  Creating migration table ...................................... 10.55ms DONE
+
+∩╗┐
+
+
+
+
+   INFO  Running migrations.  
+
+  0001_01_01_000000_create_users_table .......................... 26.20ms DONE
+  0001_01_01_000001_create_cache_table .......................... 15.83ms DONE
+  0001_01_01_000002_create_jobs_table ........................... 21.66ms DONE
+  2026_04_24_000001_create_departments_table .................... 11.45ms DONE
+  2026_04_24_000002_create_levels_table .......................... 8.80ms DONE
+∩╗┐  2026_04_24_000003_create_courses_table ......................... 9.36ms DONE
+  2026_04_24_000004_create_rooms_table ........................... 8.51ms DONE
+  2026_04_24_000005_create_groups_table .......................... 8.24ms DONE
+  2026_04_24_000006_create_schedules_table ....................... 4.55ms DONE
+  2026_04_24_000007_update_users_table_with_school_fields ........ 1.80ms DONE
+  2026_04_25_000001_add_role_to_users_table ...................... 0.49ms DONE
+  2026_04_25_000002_update_users_role_enum_values ................ 0.46ms DONE
+  2026_04_25_112608_create_personal_access_tokens_table ......... 16.72ms DONE
+  2026_04_25_112609_add_doctor_id_and_semester_to_schedules_table  1.99ms DONE
+  2026_04_25_235959_create_doctor_preferences_table .............. 4.32ms DONE
+  2026_04_30_000001_create_time_slots_table ..................... 29.01ms DONE
+  2026_04_30_000004_update_rooms_table_for_study_places ......... 48.66ms DONE
+  2026_04_30_000005_add_room_place_columns ....................... 2.66ms DONE
+  2026_04_30_000006_make_room_capacity_nullable ................. 27.43ms DONE
+  2026_05_01_000001_add_level_id_to_schedules_table ............. 23.62ms DONE
+  2026_05_01_000001_create_regulations_table ..................... 4.90ms DONE
+  2026_05_01_000002_add_regulation_id_to_courses_table .......... 40.16ms DONE
+  2026_05_02_000002_add_type_and_note_to_schedules_table ......... 1.58ms DONE
+  2026_05_02_000003_add_type_to_doctor_preferences_table ......... 0.84ms DONE
+  2026_05_02_000004_create_exam_schedules_table .................. 4.91ms DONE
+  2026_05_02_000005_add_practical_exam_fields_to_courses_table .. 13.46ms DONE
+  2026_05_02_000006_create_exam_sessions_table ................... 4.46ms DONE
+  2026_05_02_000007_create_exam_room_assignments_table ........... 4.84ms DONE
+  2026_05_02_000008_update_exam_schedules_table_for_sessions_and_modes  80.48ms DONE
+  2026_05_02_000009_make_exam_schedule_group_nullable ........... 43.65ms DONE
+  2026_05_03_000001_add_regulation_id_to_groups_users_schedules_exam_sessions_and_exam_schedules_table  150.34ms DONE
+  2026_05_03_000002_create_course_enrollments_table .............. 9.70ms DONE
+  2026_05_03_000003_create_allowed_users_table ................... 8.96ms DONE
+  2026_05_03_000004_add_rank_and_status_to_doctor_preferences_table  13.56ms DONE
+  2026_05_04_000001_add_batch_no_and_capacity_used_to_schedules_table  9.63ms DONE
+  2026_05_04_000002_add_course_type_to_courses_table ............. 5.33ms DONE
+  2026_05_05_000001_create_course_offerings_and_update_course_type  6.79ms DONE
+  2026_05_05_000001_create_schedule_conflicts_table .............. 4.68ms DONE
+  2026_05_05_000002_create_app_notifications_table ............... 4.33ms DONE
+  2026_05_05_000003_create_doctor_availabilities_table ........... 4.94ms DONE
+  2026_05_05_144340_add_delivery_mode_to_doctor_preferences_table  4.98ms DONE
+  2026_05_05_144435_add_delivery_mode_to_schedules_table ......... 4.97ms DONE
+  2026_05_06_000001_update_schedule_conflicts_table ............. 53.41ms DONE
+  2026_05_07_000001_add_type_to_app_notifications_table .......... 4.93ms DONE
+  2026_05_07_000001_ensure_schedule_conflicts_table ............. 49.14ms DONE
+  2026_05_07_000002_add_priority_to_levels_table ................. 4.94ms DONE
+  2026_05_07_000002_add_shared_course_fields_and_pivots ......... 46.76ms DONE
+  2026_05_08_000001_add_section_type_to_courses_and_merge_fields_to_schedules_table  18.10ms DONE
+  2026_05_09_000001_add_program_and_students_count_to_groups_table  10.61ms DONE
+  2026_05_09_000002_create_level_student_counts_table ........... 10.15ms DONE
+  2026_05_09_000003_create_course_registration_counts_table ..... 10.28ms DONE
+  2026_05_20_000001_create_programs_table ....................... 10.05ms DONE
+  2026_05_24_000001_add_student_level_id_to_course_registration_counts_table  46.80ms DONE
+  2026_05_24_000001_create_course_schedule_batches_table ........ 10.97ms DONE
+  2026_05_24_000002_add_course_schedule_batch_id_to_schedules_table  6.09ms DONE
+  2026_05_24_000002_create_schedule_conflict_doctors_table ....... 5.07ms DONE
+  2026_05_24_000003_create_regulation_files_table ................ 4.42ms DONE
+  2026_05_24_000004_update_courses_regulation_constraints_and_fields  43.23ms DONE
+  2026_05_24_000005_create_student_course_registrations_table .... 9.34ms DONE
+  2026_06_04_000001_add_department_id_to_schedules_table ....... 107.12ms DONE
+  2026_06_05_000001_add_program_and_doctor_refs_to_courses_table  212.23ms DONE
+  2026_06_05_100346_create_student_counts_table ................. 15.11ms DONE
+  2026_06_05_110509_add_columns_to_groups_table ................. 65.72ms DONE
+  2026_06_05_200000_add_regulation_id_to_student_counts_table ... 48.34ms DONE
+
+
+   INFO  Seeding database.  
+
+Starting database seeding...
+Seeding Departments
+  Database\Seeders\DepartmentSeeder .................................. RUNNING  
+  Database\Seeders\DepartmentsSeeder ................................. RUNNING  
+Departments file found: yes
+Reading departments from: C:\fullstack_university\university_project\database/data/departments.csv
+Departments seeded: 10
+  Database\Seeders\DepartmentsSeeder .............................. 79 ms DONE  
+
+  Database\Seeders\DepartmentSeeder ............................... 83 ms DONE  
+
+Seeding Programs
+  Database\Seeders\ProgramSeeder ..................................... RUNNING  
+  Database\Seeders\ProgramsSeeder .................................... RUNNING  
+Programs file found: yes
+Reading programs from: C:\fullstack_university\university_project\database/data/programs.csv
+Programs seeded: 14
+  Database\Seeders\ProgramsSeeder ................................. 79 ms DONE  
+
+  Database\Seeders\ProgramSeeder .................................. 81 ms DONE  
+
+Seeding Levels
+  Database\Seeders\LevelSeeder ....................................... RUNNING  
+  Database\Seeders\LevelsSeeder ...................................... RUNNING  
+Levels file found: no
+Levels file not found at: C:\fullstack_university\university_project\database/data/levels.csv
+Levels seeded: 4
+  Database\Seeders\LevelsSeeder ................................... 20 ms DONE  
+
+  Database\Seeders\LevelSeeder .................................... 22 ms DONE  
+
+Seeding Rooms
+  Database\Seeders\RoomSeeder ........................................ RUNNING  
+  Database\Seeders\RoomsDataSeeder ................................... RUNNING  
+Data folders under database/data: courses, ╪º┘à╪º┘â┘å
+Places folder found: yes
+Reading rooms from: C:\fullstack_university\university_project\database/data\╪º┘à╪º┘â┘å
+Found room data file: C:\fullstack_university\university_project\database\data\╪º┘à╪º┘â┘å\Table (version 1) 2 term 2025-2026 (1).xlsx
+Found room data file: C:\fullstack_university\university_project\database\data\╪º┘à╪º┘â┘å\tanta_math_schedule_2025_2026 (1).json
+Places files found: 2
+Room rows parsed from files: 1
+Rooms seeded from files: 0
+Room rows skipped (empty name): 1
+Rooms in table after file processing: 0
+No valid rooms found from files; seeding fallback rooms.
+Seeding fallback rooms into rooms table...
+Fallback room definitions processed: 31
+Actual rooms in table after fallback: 31
+Final rooms count: 31
+  Database\Seeders\RoomsDataSeeder ............................. 1,535 ms DONE  
+
+  Database\Seeders\RoomSeeder .................................. 1,537 ms DONE  
+
+Seeding Users (admin/doctors)
+  Database\Seeders\UserSeeder ........................................ RUNNING  
+Doctors seeded: 1
+Users seeded: 3
+  Database\Seeders\UserSeeder .................................... 846 ms DONE  
+
+Seeding Courses (Math prioritised)
+  Database\Seeders\CourseSeeder ...................................... RUNNING  
+Courses folder found: yes
+Loading course file: C:\fullstack_university\university_project\database\data\courses\final_exams_2026_english (1).json
+Courses extracted from exam JSON: 803
+Doctors linked from non-empty doctor fields: 0
+Rows with empty doctor: 803
+Inspecting math file for doctors: C:\fullstack_university\university_project\database\data\┘à┘é╪▒╪▒╪º╪¬ ┘é╪│┘à ╪º┘ä╪▒┘è╪º╪╢┘è╪º╪¬ ╪¬╪▒┘à ╪½╪º┘å 2025-2026.xlsx
+Detected math file columns: course_code=none, course_name=none, lecture_doctor=none, section_doctor=none, practical_doctor=none, doctor=none, doctor_email=none
+Normal course catalog files found: 0
+Using exam JSON as fallback: yes
+Course catalog files processed: 1
+Courses seeded: 773
+Courses seeded from exam JSON: 773
+Skipped rows without course and code: 30
+Skipped exam files: 0
+Courses with default credit hours: 773
+Departments created from section names: 10
+Math courses file found: yes
+Doctors found: 267
+Doctors seeded: 254
+Courses linked to doctors: 0
+Courses not matched to doctors: 0
+  Database\Seeders\CourseSeeder ............................... 70,062 ms DONE  
+
+Database seeding completed.

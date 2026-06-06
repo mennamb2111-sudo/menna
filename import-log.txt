@@ -1,0 +1,9 @@
+﻿Reading Excel: Table (version 1) 2 term 2025-2026 (1).xlsx
+Attempting PDF read: 3-╪º┘ä┘ä╪º╪ª╪¡╪⌐ ╪º┘ä╪»╪º╪«┘ä┘è╪⌐ ┘ä┘ä╪╣┘à┘ä ╪¿┘å╪╕╪º┘à ╪º┘ä╪│╪º╪╣╪º╪¬ ╪º┘ä┘à╪╣╪¬┘à╪»╪⌐ ┘ä┘â┘ä┘è╪⌐ ╪º┘ä╪╣┘ä┘ê┘à-╪¼╪º┘à╪╣╪⌐ ╪╖┘å╪╖╪º.pdf
+PDF parser not available; skipping PDF files. To enable, run: composer require smalot/pdfparser
+Import complete:
+Created rooms: 0
+Updated rooms: 22
+Skipped rows: 0
+Warnings:
+ - PDF parser not available; skipping PDF files. To enable, run: composer require smalot/pdfparser

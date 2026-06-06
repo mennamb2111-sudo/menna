@@ -1,0 +1,83 @@
+﻿
+  Dropping all tables ........................................... 10.09ms DONE
+
+   INFO  Preparing database.  
+
+  Creating migration table ...................................... 11.31ms DONE
+
+∩╗┐
+
+
+
+
+   INFO  Running migrations.  
+
+  0001_01_01_000000_create_users_table .......................... 32.51ms DONE
+  0001_01_01_000001_create_cache_table .......................... 18.37ms DONE
+  0001_01_01_000002_create_jobs_table ........................... 23.21ms DONE
+  2026_04_24_000001_create_departments_table .................... 14.04ms DONE
+  2026_04_24_000002_create_levels_table .......................... 9.46ms DONE
+∩╗┐  2026_04_24_000003_create_courses_table ........................ 10.54ms DONE
+  2026_04_24_000004_create_rooms_table ........................... 9.96ms DONE
+  2026_04_24_000005_create_groups_table .......................... 9.70ms DONE
+  2026_04_24_000006_create_schedules_table ....................... 5.01ms DONE
+  2026_04_24_000007_update_users_table_with_school_fields ........ 2.48ms DONE
+  2026_04_25_000001_add_role_to_users_table ...................... 0.60ms DONE
+  2026_04_25_000002_update_users_role_enum_values ................ 0.50ms DONE
+  2026_04_25_112608_create_personal_access_tokens_table ......... 18.20ms DONE
+  2026_04_25_112609_add_doctor_id_and_semester_to_schedules_table  1.87ms DONE
+  2026_04_25_235959_create_doctor_preferences_table .............. 5.66ms DONE
+  2026_04_30_000001_create_time_slots_table ..................... 31.87ms DONE
+  2026_04_30_000004_update_rooms_table_for_study_places ......... 50.87ms DONE
+  2026_04_30_000005_add_room_place_columns ....................... 1.89ms DONE
+  2026_04_30_000006_make_room_capacity_nullable ................. 28.04ms DONE
+  2026_05_01_000001_add_level_id_to_schedules_table ............. 31.71ms DONE
+  2026_05_01_000001_create_regulations_table ..................... 7.74ms DONE
+  2026_05_01_000002_add_regulation_id_to_courses_table .......... 37.01ms DONE
+  2026_05_02_000002_add_type_and_note_to_schedules_table ......... 1.92ms DONE
+  2026_05_02_000003_add_type_to_doctor_preferences_table ......... 0.93ms DONE
+  2026_05_02_000004_create_exam_schedules_table .................. 5.30ms DONE
+  2026_05_02_000005_add_practical_exam_fields_to_courses_table .. 16.11ms DONE
+  2026_05_02_000006_create_exam_sessions_table ................... 6.27ms DONE
+  2026_05_02_000007_create_exam_room_assignments_table ........... 6.45ms DONE
+  2026_05_02_000008_update_exam_schedules_table_for_sessions_and_modes  104.47ms DONE
+  2026_05_02_000009_make_exam_schedule_group_nullable ........... 49.37ms DONE
+  2026_05_03_000001_add_regulation_id_to_groups_users_schedules_exam_sessions_and_exam_schedules_table  165.44ms DONE
+  2026_05_03_000002_create_course_enrollments_table ............. 11.54ms DONE
+  2026_05_03_000003_create_allowed_users_table .................. 17.85ms DONE
+  2026_05_03_000004_add_rank_and_status_to_doctor_preferences_table  15.70ms DONE
+  2026_05_04_000001_add_batch_no_and_capacity_used_to_schedules_table  11.10ms DONE
+  2026_05_04_000002_add_course_type_to_courses_table ............. 5.46ms DONE
+  2026_05_05_000001_create_course_offerings_and_update_course_type  7.10ms DONE
+  2026_05_05_000001_create_schedule_conflicts_table .............. 6.30ms DONE
+  2026_05_05_000002_create_app_notifications_table ............... 4.54ms DONE
+  2026_05_05_000003_create_doctor_availabilities_table ........... 5.30ms DONE
+  2026_05_05_144340_add_delivery_mode_to_doctor_preferences_table  5.96ms DONE
+  2026_05_05_144435_add_delivery_mode_to_schedules_table ......... 4.98ms DONE
+  2026_05_06_000001_update_schedule_conflicts_table ............. 78.34ms DONE
+  2026_05_07_000001_add_type_to_app_notifications_table ......... 22.76ms DONE
+  2026_05_07_000001_ensure_schedule_conflicts_table ............. 71.62ms DONE
+  2026_05_07_000002_add_priority_to_levels_table ................. 5.33ms DONE
+  2026_05_07_000002_add_shared_course_fields_and_pivots ......... 55.82ms FAIL
+
+   Illuminate\Database\QueryException 
+
+  SQLSTATE[HY000]: General error: 1 no such table: courses (Connection: sqlite, Database: C:\fullstack_university\university_project\database\database.sqlite, SQL: alter table "courses" add column "is_shared" tinyint(1) not null default '0')
+
+  at vendor\laravel\framework\src\Illuminate\Database\Connection.php:838
+    834Γûò             $exceptionType = $this->isUniqueConstraintError($e)
+    835Γûò                 ? UniqueConstraintViolationException::class
+    836Γûò                 : QueryException::class;
+    837Γûò 
+  Γ₧£ 838Γûò             throw new $exceptionType(
+    839Γûò                 $this->getNameWithReadWriteType(),
+    840Γûò                 $query,
+    841Γûò                 $this->prepareBindings($bindings),
+    842Γûò                 $e,
+
+  1   vendor\laravel\framework\src\Illuminate\Database\Connection.php:578
+      PDOException::("SQLSTATE[HY000]: General error: 1 no such table: courses")
+
+  2   vendor\laravel\framework\src\Illuminate\Database\Connection.php:578
+      PDO::prepare("alter table "courses" add column "is_shared" tinyint(1) not null default '0'")
+
